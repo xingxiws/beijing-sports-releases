@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.06",
-  "versionCode": 105,
-  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.06.apk",
-  "sha256": "e8cb11f7e0922bf818c7c74122db14d117552359a17f1f6ace81dfbe328cb269",
-  "notes": "弹窗美化后的公开源升级测试版"
+  "versionName": "1.4.07",
+  "versionCode": 106,
+  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.07.apk",
+  "sha256": "a6d459445fc5cd8f43ee22b54adab6d9a8095ce3a42fe4c99b72987ecb9fba5d",
+  "notes": "安装成功后自动删除安装包；优化更新提示文案"
 }
