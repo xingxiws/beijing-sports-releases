@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.10",
-  "versionCode": 109,
-  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.10.apk",
-  "sha256": "3e51107c4ff09aca0919949c82ceea36ce6d0d80df3011e5789eb773b1bc6ce3",
-  "notes": "缓存安装包复用测试版本"
+  "versionName": "1.4.11",
+  "versionCode": 110,
+  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.11.apk",
+  "sha256": "13ff2f8ba2aedbdbb686135d6de7a3e48131cbf045b1599d68226f8521517faa",
+  "notes": "文字直播页增加屏幕常亮开关，按球队主题色显示"
 }
