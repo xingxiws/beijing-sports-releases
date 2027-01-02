@@ -1,7 +1,7 @@
 {
-  "versionName": "1.4.11",
-  "versionCode": 110,
-  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.11.apk",
-  "sha256": "13ff2f8ba2aedbdbb686135d6de7a3e48131cbf045b1599d68226f8521517faa",
-  "notes": "文字直播页增加屏幕常亮开关，按球队主题色显示"
+  "versionName": "1.4.12",
+  "versionCode": 111,
+  "apkUrl": "https://raw.githubusercontent.com/xingxiws/beijing-sports-releases/main/schedule-1.4.12.apk",
+  "sha256": "39c865b27cb33c822030fb0ecb26bc8f39db10956e2c63c995d69d2d19472e1d",
+  "notes": "修复跨赛季赛程抓取：识别 football-charts 的 current_season，并优先采用懂球帝更新的新赛季"
 }
